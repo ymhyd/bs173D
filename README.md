@@ -1,5 +1,3 @@
-# bs173D
-bs173D基于YOLO的手势识别系统源码 Python Django Vue3 前后分离
 ## 源码问题查看主页咨询
 
 ### 一、关键词
